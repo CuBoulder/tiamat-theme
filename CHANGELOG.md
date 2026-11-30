@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### Newsletter: Remove jQuery reference from IIFE wrapper
+  The Newsletter node has included JavaScript wrapped in an IIFE so that it doesn't become global. Previously there was a reference to jQuery passed there that was never called. Through D10, this was the normal pattern to access jQuery attached on every page, but it is no longer needed. 
+  
+  Functionally, nothing changes.
+  
+  Resolves #1888 
+---
+
 ## [20261119] - 2026-11-19
 
 - ### #1885 - Slate Forms: Remove jQuery reference that throws errors and breaks render for anonymous Users
