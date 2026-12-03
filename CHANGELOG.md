@@ -9,13 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [20261202] - 2026-12-02
+
 - ### Newsletter: Remove jQuery reference from IIFE wrapper
-  The Newsletter node has included JavaScript wrapped in an IIFE so that it doesn't become global. Previously there was a reference to jQuery passed there that was never called. Through D10, this was the normal pattern to access jQuery attached on every page, but it is no longer needed. 
-  
+
+  The Newsletter node has included JavaScript wrapped in an IIFE so that it doesn't become global. Previously there was a reference to jQuery passed there that was never called. Through D10, this was the normal pattern to access jQuery attached on every page, but it is no longer needed.
+
   Functionally, nothing changes.
-  
-  Resolves #1888 
----
+
+  Resolves #1888
+
+***
 
 ## [20261119] - 2026-11-19
 
@@ -5205,7 +5209,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.20221109] - 2022-11-09
 
-[unreleased]: https://github.com/CuBoulder/tiamat-theme/compare/20261119...HEAD
+[unreleased]: https://github.com/CuBoulder/tiamat-theme/compare/20261202...HEAD
+[20261202]: https://github.com/CuBoulder/tiamat-theme/compare/20261119...20261202
 [20261119]: https://github.com/CuBoulder/tiamat-theme/compare/20261022...20261119
 [20261022]: https://github.com/CuBoulder/tiamat-theme/compare/20261014...20261022
 [20261014]: https://github.com/CuBoulder/tiamat-theme/compare/20261007...20261014
