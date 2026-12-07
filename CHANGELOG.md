@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### Update narrow lead size
+  Updated the Lead style font-size in narrow articles to not be so large. Size specified by Kevin.
+  
+  Resolves #1894 
+---
+
 ## [20261202] - 2026-12-02
 
 - ### Newsletter: Remove jQuery reference from IIFE wrapper
