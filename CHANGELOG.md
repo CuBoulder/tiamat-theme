@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### MJML: Fixes Crashes in Outlook (Classic)
+  Outlook Classic in particular was not able to process mso conditionals in Email HTML and would freeze and need to be force quit when MJML email recipients would open an email containing these mso conditionals in this client. This has been corrected to use a different method to enforce brand colors across light/dark modes rather than mso conditionals, to stop crashes in Outlook Classic. 
+  
+  Resolves #1891 
+---
+
 - ### Update narrow lead size
   Updated the Lead style font-size in narrow articles to not be so large. Size specified by Kevin.
   
