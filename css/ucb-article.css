@@ -229,6 +229,11 @@ i.fa-regular.fa-calendar {
   .ucb-page-style-narrow .ucb-article-body .paragraph--type--article-content .ucb-article-text {
     font-size: 19px;
   }
+  
+  .ucb-page-style-narrow .ucb-article-body .paragraph--type--article-content .ucb-article-text .lead,
+  .ucb-page-style-narrow .ucb-article-body .paragraph--type--article-content .ucb-article-text p.lead {
+    font-size: 115%;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 991.98px) {
