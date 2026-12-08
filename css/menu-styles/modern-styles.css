@@ -90,8 +90,20 @@
   }
 
   .ucb-main-nav-container.ucb-secondary-menu-position-above .menu.social-media .icon-bg a,
-  .ucb-main-nav-container.ucb-secondary-menu-position-above .ucb-menu a {
+  .ucb-main-nav-container.ucb-secondary-menu-position-above .ucb-menu a.nav-link {
     color: #fff;
+  }
+
+  .ucb-main-nav-container .ucb-mega-menu a.ucb-mega-menu-heading-link,
+  .ucb-main-nav-container .ucb-mega-menu a.ucb-mega-menu-heading-link:link,
+  .ucb-main-nav-container .ucb-mega-menu a.ucb-mega-menu-heading-link:visited {
+    color: var(--ucb-link);
+  }
+
+  .ucb-main-nav-container .ucb-mega-menu a.ucb-mega-menu-heading-link:hover,
+  .ucb-main-nav-container .ucb-mega-menu a.ucb-mega-menu-heading-link:focus,
+  .ucb-main-nav-container .ucb-mega-menu a.ucb-mega-menu-heading-link:active {
+    color: var(--ucb-link-visited);
   }
 
   .ucb-primary-menu-region,
