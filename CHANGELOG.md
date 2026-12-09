@@ -9,27 +9,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [20261209] - 2026-12-09
+
 - ### Issue/1893
+
   Fixes the mega menu header links to be the CU blue link color properly instead of white.
-  
-  Also fixes the secondary navigations that stack inappropriately at different mobile sizes. Everything should be synced properly now. You can test this part using the Aerospace site as listed in issue #1838. 
+
+  Also fixes the secondary navigations that stack inappropriately at different mobile sizes. Everything should be synced properly now. You can test this part using the Aerospace site as listed in issue #1838.
   (Caution: Aerospace is like 60+ gbs in size.)
-  
-  Resolves  #1893 
-  Resolves #1838 
----
+
+  Resolves  #1893
+  Resolves #1838
+
+***
 
 - ### MJML: Fixes Crashes in Outlook (Classic)
-  Outlook Classic in particular was not able to process mso conditionals in Email HTML and would freeze and need to be force quit when MJML email recipients would open an email containing these mso conditionals in this client. This has been corrected to use a different method to enforce brand colors across light/dark modes rather than mso conditionals, to stop crashes in Outlook Classic. 
-  
-  Resolves #1891 
----
+
+  Outlook Classic in particular was not able to process mso conditionals in Email HTML and would freeze and need to be force quit when MJML email recipients would open an email containing these mso conditionals in this client. This has been corrected to use a different method to enforce brand colors across light/dark modes rather than mso conditionals, to stop crashes in Outlook Classic.
+
+  Resolves #1891
+
+***
 
 - ### Update narrow lead size
+
   Updated the Lead style font-size in narrow articles to not be so large. Size specified by Kevin.
-  
-  Resolves #1894 
----
+
+  Resolves #1894
+
+***
 
 ## [20261202] - 2026-12-02
 
@@ -5231,7 +5239,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.20221109] - 2022-11-09
 
-[unreleased]: https://github.com/CuBoulder/tiamat-theme/compare/20261202...HEAD
+[unreleased]: https://github.com/CuBoulder/tiamat-theme/compare/20261209...HEAD
+[20261209]: https://github.com/CuBoulder/tiamat-theme/compare/20261202...20261209
 [20261202]: https://github.com/CuBoulder/tiamat-theme/compare/20261119...20261202
 [20261119]: https://github.com/CuBoulder/tiamat-theme/compare/20261022...20261119
 [20261022]: https://github.com/CuBoulder/tiamat-theme/compare/20261014...20261022
