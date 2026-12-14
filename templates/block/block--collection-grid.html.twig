@@ -26,25 +26,21 @@
 
 {% set baseurlJSON = url('<front>')|render|trim('/') %}
 
-{% set includeTags = "" %}
-{% set myTypes = content.field_collection_grid_type %}
+{# Field groups nest these fields, so they are no longer on content.*. #}
+{% set blockContent = content['#block_content'] %}
 
-{% set filterItemsStyle = "collection-filter-hide" %}
-{% if content.field_collections_filter|render|striptags|trim == "Fade Items" %}
-  {% set filterItemsStyle = "collection-filter-fade" %}
-{% endif %}
+{% set typeIds = [] %}
+{% for item in blockContent.field_collection_grid_type %}
+  {% set typeIds = typeIds|merge([item.target_id]) %}
+{% endfor %}
 
-{% set multiselectStyle = "collection-multiselect-single" %}
-{% if content.field_collections_multiselect|render|striptags|trim == "Multi Select List" %}
-  {% set multiselectStyle = "collection-multiselect-multi" %}
-{% endif %}
+{% set filterItemsStyle = blockContent.field_collections_filter.value == '0' ? 'collection-filter-fade' : 'collection-filter-hide' %}
 
-{% set displayStyle = "show" %}
-{% if content.field_collections_display|render|striptags|trim == "Hide" %}
-  {% set displayStyle = "hide" %}
-{% endif %}
+{% set multiselectStyle = blockContent.field_collections_multiselect.value == '1' ? 'collection-multiselect-multi' : 'collection-multiselect-single' %}
 
-{% set blockID = elements.content['#block_content'].id() %}
+{% set displayStyle = blockContent.field_collections_display.value == '0' ? 'hide' : 'show' %}
+
+{% set blockID = blockContent.id() %}
 
 {% extends '@boulder_base/block/styled-block.html.twig' %}
 {% block content %}
@@ -55,7 +51,7 @@
         {# Single Select List #}
         {% if multiselectStyle == "collection-multiselect-single" %}
           <div class="collections-filter-list">
-            {% for key, item in content['#block_content'].field_collection_category_select %}
+            {% for key, item in blockContent.field_collection_category_select %}
               <div class="collection-grid-filters">
                 <h3 class="category-filter-label">
                   {{ item.entity.field_collection_filter_label.value }}
@@ -73,7 +69,7 @@
             {# <input type="reset" value="Reset Filters" class="category-filter-reset" onclick="collectionGridResetFilters()"></input> #}
           </div>
         {% elseif multiselectStyle == "collection-multiselect-multi" %}
-          {% for key, item in content['#block_content'].field_collection_category_select %}
+          {% for key, item in blockContent.field_collection_category_select %}
             <div class="collection-filter-links">
               <h3 class="category-filter-label">
                 {{ item.entity.field_collection_filter_label.value }}
@@ -95,7 +91,7 @@
         <div class="collection-grid-filter-checks">
           <span hidden class="collection-grid-filter-span-{{ blockID }}"></span>
         </div>
-        <div id="collections-grid-block-data-{{ blockID }}" data-jsonapi="{{ collectionsJSON }}" data-jsoncats="{{ collectionsCatsJSON }}" data-extags="{{ content.field_collection_grid_type|render|striptags|trim }}" data-bodydisplay="{{ displayStyle }}" data-baseurl="{{ baseurlJSON }}" class="collections-grid-block-data"></div>
+        <div id="collections-grid-block-data-{{ blockID }}" data-jsonapi="{{ collectionsJSON }}" data-jsoncats="{{ collectionsCatsJSON }}" data-extags="{{ typeIds|join(',') }}" data-bodydisplay="{{ displayStyle }}" data-baseurl="{{ baseurlJSON }}" class="collections-grid-block-data"></div>
       </div>
     </div>
   </collection-grid>
