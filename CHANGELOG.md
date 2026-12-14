@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### Update collection grid
+  Collection grid is using outdated field data accessing in the Twig template.
+  
+  theme => https://github.com/CuBoulder/tiamat-theme/pull/1900
+  custom entities => https://github.com/CuBoulder/tiamat-custom-entities/pull/251
+  
+  Resolves #1899 
+---
+
 ## [20261209] - 2026-12-09
 
 - ### Issue/1893
