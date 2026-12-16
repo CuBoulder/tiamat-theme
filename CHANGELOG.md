@@ -9,14 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [20261216] - 2026-12-16
+
 - ### Update collection grid
+
   Collection grid is using outdated field data accessing in the Twig template.
-  
+
   theme => https://github.com/CuBoulder/tiamat-theme/pull/1900
   custom entities => https://github.com/CuBoulder/tiamat-custom-entities/pull/251
-  
-  Resolves #1899 
----
+
+  Resolves #1899
+
+***
 
 ## [20261209] - 2026-12-09
 
@@ -5248,7 +5252,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.20221109] - 2022-11-09
 
-[unreleased]: https://github.com/CuBoulder/tiamat-theme/compare/20261209...HEAD
+[unreleased]: https://github.com/CuBoulder/tiamat-theme/compare/20261216...HEAD
+[20261216]: https://github.com/CuBoulder/tiamat-theme/compare/20261209...20261216
 [20261209]: https://github.com/CuBoulder/tiamat-theme/compare/20261202...20261209
 [20261202]: https://github.com/CuBoulder/tiamat-theme/compare/20261119...20261202
 [20261119]: https://github.com/CuBoulder/tiamat-theme/compare/20261022...20261119
