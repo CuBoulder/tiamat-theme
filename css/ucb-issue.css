@@ -38,7 +38,7 @@
 
 .issue-section-teaser-read,
 .issue-section-feature-read {
-  color: #0277BD;
+  color: #1565C0;
   transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
   text-decoration: none;
   text-decoration-color: rgba(2, 119, 189, 0.65);

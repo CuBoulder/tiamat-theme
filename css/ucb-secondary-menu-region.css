@@ -85,7 +85,7 @@
   }
   .ucb-button-blue.ucb-main-nav-container.ucb-secondary-menu-position-inline .ucb-secondary-menu-region .menu.social-media .icon-bg,
   .ucb-button-blue.ucb-main-nav-container.ucb-secondary-menu-position-inline .ucb-secondary-menu-region li.menu-item a:not(.is-active) {
-    background-color: #0277BD;
+    background-color: #1565C0;
     color: #FFF;
     transition: box-shadow 0.5s ease, background-color 0.5s ease, color 0.5s ease;
   }

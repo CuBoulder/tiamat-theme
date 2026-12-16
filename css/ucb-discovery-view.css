@@ -76,16 +76,16 @@
 
 .ucb-preview-toolbar .btn {
   background-color: #fff;
-  color: #0277BD;
-  border-color: #0277BD;
+  color: #1565C0;
+  border-color: #1565C0;
   font-weight: bolder;
 }
 
 /* Active (checked) button */
 .ucb-preview-toolbar .btn-check:checked + .btn {
-  background-color: #0277BD;
+  background-color: #1565C0;
   color: #fff;
-  border-color: #0277BD;
+  border-color: #1565C0;
 }
 
 .ucb-preview-shell {

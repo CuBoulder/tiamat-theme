@@ -130,7 +130,7 @@
   .localist_minicalendar_pager
   a:visited {
   color: #fff;
-  background-color: #0277bd;
+  background-color: #1565C0;
 }
 
 .ucb-events-calendar
@@ -203,7 +203,7 @@
   .localist_minicalendar
   .localist_minicalendar_minicalendar
   .localist_minicalendar_today {
-  background: #0277bd;
+  background: #1565C0;
   border-bottom: inherit;
 }
 
@@ -229,7 +229,7 @@
 }
 
 .ucb-events-calendar .localist-widget-hl .event-card .event-short-date {
-  background: #0277bd;
+  background: #1565C0;
 }
 
 .ucb-events-calendar .localist-widget-hl .event-card {

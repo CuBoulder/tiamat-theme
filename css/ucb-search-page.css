@@ -46,7 +46,7 @@
 }
 
 #search-form #edit-basic .form-search:focus {
-  outline: #0277BD solid 2px;
+  outline: #1565C0 solid 2px;
   outline-offset: 3px;
 }
 
@@ -126,7 +126,7 @@
 }
 
 #google-cse-results .gsc-result .gs-result .gs-spelling a {
-  color: #0277BD;
+  color: #1565C0;
 }
 
 #google-cse-results .gsc-result .gs-result .gs-spelling-original,
@@ -139,7 +139,7 @@
 }
 
 #google-cse-results .gsc-result a.gs-title {
-  color: #0277BD;
+  color: #1565C0;
   display: block;
   text-decoration: none;
   font-size: 1.1em;
@@ -177,7 +177,7 @@
   line-height: 1;
   padding: 8px;
   text-decoration: none;
-  color: #0277BD;
+  color: #1565C0;
 }
 
 #google-cse-results .gsc-cursor .gsc-cursor-page:hover {
@@ -186,8 +186,8 @@
 }
 
 #google-cse-results .gsc-cursor .gsc-cursor-page.gsc-cursor-current-page {
-  background-color: #0277BD;
-  border: 1px solid #0277BD;
+  background-color: #1565C0;
+  border: 1px solid #1565C0;
   color: #fff;
 }
 

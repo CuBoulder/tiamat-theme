@@ -65,7 +65,7 @@
         var moreLinks = document.getElementsByClassName('article-link')
         for(let link of moreLinks){
             for(let child of link.children)
-            child.style.cssText = `background-color: #0277BD !important;
+            child.style.cssText = `background-color: #1565C0 !important;
             color: #fff !important;
             display: inline-block !important;
             padding: 5px 10px !important;
@@ -85,7 +85,7 @@
             transition: -webkit-box-shadow 0.5s ease,background-color 0.5s ease,color 0.5s ease;
             transition: -moz-box-shadow 0.5s ease,background-color 0.5s ease,color 0.5s ease;
             transition: box-shadow 0.5s ease,background-color 0.5s ease,color 0.5s ease;
-            background-color: #0277BD;
+            background-color: #1565C0;
             color: #fff !important;`
         }
 
