@@ -20,16 +20,30 @@
   padding: 1.5em;
 }
 
-.masonry-option-true .gallery-item a {
+.masonry-option-true .gallery-item .imageMediaStyle {
   position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
+  width: 100%;
   word-wrap: break-word;
   background-color: #fff;
   background-clip: border-box;
   border: 1px solid rgba(0, 0, 0, .125);
   border-radius: .25rem;
+}
+
+.ucb-image-gallery__fullscreen {
+  margin-top: 1.5rem;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+.glightbox-container .gbtn:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 .masonry-option-true .media-image-caption {
@@ -61,8 +75,3 @@
   align-self: flex-start;
 }
 
-/* Flex link wrapper: allow the image stack to define row height naturally. */
-.masonry-option-true .paragraph--type--article-image-gallery .gallery-item a .imageMediaStyle {
-  min-width: 0;
-  width: 100%;
-}
