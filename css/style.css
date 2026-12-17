@@ -2,7 +2,7 @@
 :root {
   --ucb-gold: #cfb87b;
   --ucb-light-gold: #F1EBD9;
-  --ucb-link: #0277bd;
+  --ucb-link: #1565C0;
   --ucb-link-visited: #e51c23;
   --ucb-link-dark: #01579B;
   --ucb-white: #fff;
@@ -1254,5 +1254,5 @@ body.unpublished:before {
 
 /*** KLARO Override ***/
 .klaro.ucb-klaro-styles {
-  --klaro-primary-color: #0277bd!important;
+  --klaro-primary-color: #1565C0!important;
 }

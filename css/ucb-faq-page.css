@@ -9,7 +9,7 @@
 .accordion-header .accordion-button h3 {
     margin: 0;
     margin-left: 10px;
-    color: #0277bd;
+    color: #1565C0;
     font-size: 18px;
 }
 
@@ -21,7 +21,7 @@
     content: '\f0fe  ' !important;
     font-weight: 900 !important;
     font-family: "Font Awesome 6 Free - Solid" ;
-    color: #0277bd;
+    color: #1565C0;
     font-size: 18px;
 }
   
@@ -29,7 +29,7 @@
     content: '\f146  ' !important;
     font-weight: 900 !important;
     font-family: "Font Awesome 6 Free - Solid";
-    color: #0277bd;
+    color: #1565C0;
     font-size: 18px;
 }
 

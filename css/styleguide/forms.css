@@ -44,10 +44,10 @@ input[type=email]:focus,
 input[type=tel]:focus {
   background-color: #e7e7e7;
   color: #111111 !important;
-  outline: #0277BD solid 2px; }
+  outline: #1565C0 solid 2px; }
 
 select:focus {
-  outline: #0277BD solid 2px; }
+  outline: #1565C0 solid 2px; }
 
 select[multiple=multiple] {
   padding: 5px; }

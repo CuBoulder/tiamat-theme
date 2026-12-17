@@ -23,8 +23,8 @@
 .ucb-pager li.ucb-pager-current {
   z-index: 1;
   color: #fff;
-  border: 1px solid #0277bd;
-  background-color: #0277bd;
+  border: 1px solid #1565C0;
+  background-color: #1565C0;
   font-weight: bold;
 }
 

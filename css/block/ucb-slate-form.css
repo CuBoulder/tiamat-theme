@@ -1,6 +1,6 @@
 slate-form button.form_button_submit{
   --button-text-color-blue: #fff;
-  --button-background-color-blue: #0277BD;
+  --button-background-color-blue: #1565C0;
   color: var(--button-text-color-blue) !important;
   background-color: var(--button-background-color-blue);
   display: inline-block;

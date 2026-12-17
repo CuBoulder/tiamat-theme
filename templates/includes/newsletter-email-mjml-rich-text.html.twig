@@ -48,10 +48,10 @@
   '<$1$2 align="$3">'
 )|preg_replace(
   '#<p[^>]*\\balign="(left|center|right|justify)"[^>]*>\\s*<a class="([^"]*\\bucb-link-button\\b[^"]*)"([^>]*)>((?:(?!</a>|</p>|<p[\\s>]).)*)</a>\\s*</p>#s',
-  '<table class="ucb-link-button-table" align="$1" border="0" cellpadding="0" cellspacing="0" role="presentation"><tr><td align="center" bgcolor="#0277BD"><a class="$2"$3>$4</a></td></tr></table>'
+  '<table class="ucb-link-button-table" align="$1" border="0" cellpadding="0" cellspacing="0" role="presentation"><tr><td align="center" bgcolor="#1565C0"><a class="$2"$3>$4</a></td></tr></table>'
 )|preg_replace(
   '#<p[^>]*>\\s*<a class="([^"]*\\bucb-link-button\\b[^"]*)"([^>]*)>((?:(?!</a>|</p>|<p[\\s>]).)*)</a>\\s*</p>#s',
-  '<table class="ucb-link-button-table" border="0" cellpadding="0" cellspacing="0" role="presentation"><tr><td align="center" bgcolor="#0277BD"><a class="$1"$2>$3</a></td></tr></table>'
+  '<table class="ucb-link-button-table" border="0" cellpadding="0" cellspacing="0" role="presentation"><tr><td align="center" bgcolor="#1565C0"><a class="$1"$2>$3</a></td></tr></table>'
 )|preg_replace(
   '#<a(?![^>]*\\bucb-link-button\\b)([^>]*\\bstyle=")([^"]*)"([^>]*)>#i',
   '<a$1$2;text-decoration:none;"$3>'
@@ -78,7 +78,7 @@
   .rich-text a { text-decoration: none; }
 </mj-style>
 <mj-style>
-  .rich-text a { color: #0277BD; }
+  .rich-text a { color: #1565C0; }
 </mj-style>
 <mj-style inline="inline">
 
@@ -142,7 +142,7 @@
   /* Changes ucb buttons to mjml buttons */
   .rich-text a.ucb-link-button {
     display: inline-block;
-    background-color: #0277BD;
+    background-color: #1565C0;
     color: #ffffff !important;
     font-size: 13px;
     font-weight: bold;
@@ -168,7 +168,7 @@
 
   /* prepare() rebuilds buttons as the table MJML emits for <mj-button>. Outranks the rules above! */
   .rich-text table.ucb-link-button-table { width: auto; border-collapse: separate; line-height: 100%; margin: 0 0 10px 0; }
-  .rich-text table.ucb-link-button-table td { padding: 0; border: 0; background-color: #0277BD; border-radius: 3px; mso-padding-alt: 10px 25px; }
+  .rich-text table.ucb-link-button-table td { padding: 0; border: 0; background-color: #1565C0; border-radius: 3px; mso-padding-alt: 10px 25px; }
 
   /* Bullet offset for clients that honor CSS. prepare() also wraps the list in a table so Outlook does not keep that indent on the text after the list. */
   .rich-text ul, .rich-text ol { margin: 0 0 10px 0; padding-left: 22px; }

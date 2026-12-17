@@ -79,13 +79,13 @@ td {
   visibility: hidden;
 }
 a:link {
-  color: #0277bd;
+  color: #1565C0;
 }
 a:visited {
-  color: #0277bd;
+  color: #1565C0;
 }
 a:hover {
-  color: #0277bd;
+  color: #1565C0;
 }
 a:link img,
 a:visited img {
@@ -258,7 +258,7 @@ header.ucb-black,
   padding: 0 !important;
 }
 a.button {
-  background-color: #0277bd;
+  background-color: #1565C0;
   color: #fff;
   padding: 4px 10px;
   display: inline-block;

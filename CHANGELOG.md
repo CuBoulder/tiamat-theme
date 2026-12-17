@@ -9,6 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### #1903 - Changes Blue Link/Button color from #277BD to #1565C0
+  Resolves https://github.com/CuBoulder/tiamat-theme/issues/1903
+  
+  Includes:
+  - https://github.com/CuBoulder/ucb_ckeditor_plugins/pull/110
+---
+
 - ### #1901 - A11y issues with Image Gallery block
   Adjusts the following on the Image Gallery block for accessibility:
   - Images are no longer wrapped in links on page, to correctly announce via screen readers as images with alt text
