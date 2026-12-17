@@ -9,6 +9,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### #1901 - A11y issues with Image Gallery block
+  Adjusts the following on the Image Gallery block for accessibility:
+  - Images are no longer wrapped in links on page, to correctly announce via screen readers as images with alt text
+  - Adds "View images in full screen" button to toggle carousel
+  - Focus/Aria Management in Modal Carousel - sets focus to close button, tabbing stays contained inside lightbox (instead of breaking out and continuing on the background page) and aria focuses on the new modal and announces it as "Image gallery"
+  - Corrects alt text in full screen carousel
+  
+  Resolves #1901 
+---
+
 ## [20261216] - 2026-12-16
 
 - ### Update collection grid
