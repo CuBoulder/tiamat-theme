@@ -54,7 +54,8 @@
   <div{{ create_attribute({ class: ['ucb-page-content', ucb_heading_font == 'normal' ? 'ucb-heading-font-normal'] }) }}>
     {{ page.highlighted }}
     {{ page.help }}
-    <main role="main">
+    {# "Skip to main content" skip link in html.html.twig #}
+    <main role="main" id="main-content" tabindex="-1">
       {{ block('content_sidebar', 'page.html.twig') }}
     </main>
   </div>
