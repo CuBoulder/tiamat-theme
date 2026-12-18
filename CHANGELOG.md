@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- ### #1904 - Skip to Main Content link accessibility fix
+  Resolves #1904 
+---
+
 - ### Removes 150th Badge from Site Footer
   Resolves #1905
 ---
